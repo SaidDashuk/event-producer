@@ -4,3 +4,6 @@ __pycache__/
 *.env
 *.json
 !references/test.json
+!references/forum.json
+!references/cues.json
+*.docx
